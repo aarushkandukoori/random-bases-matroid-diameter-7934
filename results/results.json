@@ -1,0 +1,14 @@
+{
+  "n_matroids": 24,
+  "n_large": 5,
+  "min_ratio_graphic": 0.4836,
+  "mean_ratio_graphic": 0.5999,
+  "min_ratio_uniform": 0.5,
+  "worst_graphic": "random G2",
+  "max_check_err": 3.55e-15,
+  "k2": 0.5544,
+  "k4": 0.3617,
+  "k8": 0.2496,
+  "k16": 0.1681,
+  "k32": 0.1115
+}
